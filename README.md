@@ -137,24 +137,6 @@ An offline-first mobile application for recording and managing customer field vi
 - Automatic retry with exponential backoff.
 - Error handling and duplicate synchronization prevention.
 
-### 03. SETU Partner App – Healthcare Application
-
-**React Native | Healthcare Technology**
-
-A healthcare application supporting laboratory partners and field workers with preventive healthcare services.
-
-**Technologies:** React Native, JavaScript, TypeScript, Redux Toolkit, REST APIs, PostgreSQL, BLE, SQLite.
-
-**Key Contributions:**
-- Reusable mobile UI development.
-- REST API integration and Redux state management.
-- Bluetooth healthcare device integrations.
-- Native Android SDK integrations.
-- Application performance optimization.
-- Offline healthcare application development.
-
----
-
 ## 🎯 Current Focus
 
 - Building scalable React Native applications.
