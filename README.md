@@ -174,22 +174,6 @@ A React Native mobile application designed to record and manage customer field v
 
 ---
 
-## 📈 GitHub Activity
-
-<div align="center">
-
-<a href="https://github.com/Bhagat1521">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
-</a>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Bhagat1521&bg_color=ffffff&color=6366f1&line=22c55e&point=0ea5e9&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" width="100%" alt="GitHub activity graph" />
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
