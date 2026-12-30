@@ -33,31 +33,94 @@ I'm a Software Developer passionate about building scalable, efficient, and user
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Technical Expertise
 
-**Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=js,ts,java,html,css" />
-</p>
-
-**Frontend & Mobile**
+### 💻 Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,redux,android" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
 </p>
 
-**Backend & Database**
+- HTML5 & CSS3
+- JavaScript (ES6+)
+- React.js
+- React Native
+- Responsive UI Development
+- Reusable Component Architecture
+- React Hooks
+
+### ⚙️ Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,sqlite" />
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-**Development Tools**
+- Node.js & Express.js
+- RESTful API Development & Integration
+- CRUD Operations
+- Axios
+- API Testing & Validation
+- Backend Error Handling
+
+### 🗄️ Database Management
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,androidstudio,netlify,vercel" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite" />
 </p>
+
+- MongoDB
+- MySQL
+- PostgreSQL
+- SQLite
+- SQL Fundamentals
+- Local Data Persistence
+- Offline Data Synchronization
+
+### 🔐 Authentication & Security
+
+- JWT Authentication
+- Google OAuth
+- Authentication & Authorization
+- Role-Based Access Control (RBAC)
+- Data Validation
+- Secure API Integration
+
+### 🔄 State Management & Navigation
+
+<p>
+<img src="https://skillicons.dev/icons?i=redux" />
+</p>
+
+- Redux & Redux Toolkit
+- Context API
+- React Navigation
+- Application State Management
+
+### 📱 Mobile & Device Integration
+
+- React Native CLI
+- Bluetooth Low Energy (BLE)
+- Healthcare Device Integration
+- Native Android SDK Integration
+- React Native NetInfo
+- Offline-First Application Development
+- Automatic & Manual Data Synchronization
+- React Native Nitro SQLite
+
+### 🧰 Development Tools & Testing
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,androidstudio,firebase" />
+</p>
+
+- Git & GitHub
+- Visual Studio Code
+- Postman
+- Android Studio
+- Firebase
+- Jest
+- Application Debugging & Testing
+- Performance Optimization</p>
 
 **Additional Technologies**
 
