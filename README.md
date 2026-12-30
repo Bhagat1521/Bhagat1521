@@ -118,7 +118,6 @@ I'm a **Software Developer** passionate about building modern, scalable, and use
 - Postman
 - Android Studio
 - Firebase
-- Jest
 - Application Debugging & Testing
 - Performance Optimization
 
