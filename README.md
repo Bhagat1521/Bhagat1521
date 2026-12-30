@@ -117,8 +117,6 @@ I'm a Software Developer passionate about building scalable, efficient, and user
 - Visual Studio Code
 - Postman
 - Android Studio
-- Firebase
-- Jest
 - Application Debugging & Testing
 - Performance Optimization</p>
 
