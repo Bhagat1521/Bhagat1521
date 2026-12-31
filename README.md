@@ -1,18 +1,18 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DDD6FE,50:BAE6FD,100:A7F3D0&height=200&section=header&text=Bhagat%20Shinde&fontSize=48&fontColor=334155&fontAlignY=38&desc=Software%20Developer%20%7C%20React%20Native%20%7C%20Full%20Stack&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Gradient header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:1E1B4B,75:312E81,100:164E63&height=220&section=header&text=Bhagat%20Shinde&fontSize=50&fontColor=F1F5F9&fontAlignY=38&desc=Software%20Developer%20%7C%20React%20Native%20%7C%20Full%20Stack&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Midnight Aurora header" />
 
 ### Building Modern Applications. Creating Meaningful Experiences.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=React+Native+Developer;Full+Stack+JavaScript+Developer;Building+Offline-First+Applications;Always+Learning+and+Building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=React+Native+Developer;Full+Stack+JavaScript+Developer;Building+Offline-First+Applications;Always+Learning+and+Building" alt="Typing SVG" />
 
 <br/>
 
 <a href="https://github.com/Bhagat1521">
-<img src="https://img.shields.io/badge/GitHub-Bhagat1521-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Bhagat1521-8B7CFF?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/bhagatshinde-dev">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-38BDF8?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
@@ -38,8 +38,8 @@ I'm a **Software Developer** passionate about building modern, scalable, and use
 
 ### 🎨 Frontend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=light" alt="Frontend technologies" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="Frontend technologies" />
 </p>
 
 - HTML5 & CSS3
@@ -51,8 +51,8 @@ I'm a **Software Developer** passionate about building modern, scalable, and use
 
 ### ⚙️ Backend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=light" alt="Backend technologies" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend technologies" />
 </p>
 
 - Node.js & Express.js
@@ -64,8 +64,8 @@ I'm a **Software Developer** passionate about building modern, scalable, and use
 
 ### 🗄️ Database Management
 
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&theme=light" alt="Database technologies" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&theme=dark" alt="Database technologies" />
 </p>
 
 - MongoDB
@@ -87,8 +87,8 @@ I'm a **Software Developer** passionate about building modern, scalable, and use
 
 ### 🔄 State Management & Navigation
 
-<p>
-<img src="https://skillicons.dev/icons?i=redux&theme=light" alt="Redux" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=redux&theme=dark" alt="Redux" />
 </p>
 
 - Redux & Redux Toolkit
@@ -109,8 +109,8 @@ I'm a **Software Developer** passionate about building modern, scalable, and use
 
 ### 🧰 Development Tools & Testing
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,androidstudio,firebase&theme=light" alt="Development tools" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,androidstudio,firebase&theme=dark" alt="Development tools" />
 </p>
 
 - Git & GitHub
@@ -178,10 +178,10 @@ A React Native mobile application designed to record and manage customer field v
 <div align="center">
 
 <a href="https://github.com/Bhagat1521">
-<img src="https://img.shields.io/badge/GitHub-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-8B7CFF?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/bhagatshinde-dev">
-<img src="https://img.shields.io/badge/LinkedIn-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-38BDF8?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -190,6 +190,6 @@ A React Native mobile application designed to record and manage customer field v
 
 ### 💜 Code. Create. Innovate.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A7F3D0,50:BAE6FD,100:DDD6FE&height=110&section=footer" width="100%" alt="Gradient footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,45:312E81,75:1E1B4B,100:0B1020&height=130&section=footer" width="100%" alt="Midnight Aurora footer" />
 
 </div>
